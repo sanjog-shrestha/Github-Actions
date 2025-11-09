@@ -3,8 +3,8 @@ const dayOfTheWeek = (date = new Date()) => {
 
     return days[date.getDay()];
 }
-""
 
+{dsada}
 try {
     document.getElementById('day').innerText = dayOfTheWeek();
 } catch(err) {}
